@@ -8,10 +8,11 @@ import Notes from './components/Notes.jsx';
 import FetchApi from './components/FetchApi.jsx';
 import Axios from './components/Axios.jsx';
 import UseEffect from './components/UseEffect.jsx';
+import Gallery from './components/Gallery.jsx';
 function App() {
   return (
     <div>
-     <UseEffect/>
+   <Gallery/>
     </div>
   )
 }
