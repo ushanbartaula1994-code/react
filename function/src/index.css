@@ -1,0 +1,22 @@
+.box{
+    height: 300px;
+    width: 250px;
+    background-color: chocolate;
+}
+.page1{
+    height: 300px;
+    width: 250px;
+    background-color: rgb(33, 44, 143);
+}
+
+.page2{
+    height: 300px;
+    width: 250px;
+    background-color: rgb(143, 33, 33);
+}
+
+.page3{
+    height: 300px;
+    width: 250px;
+    background-color: rgba(12, 9, 9, 0.712);
+}
